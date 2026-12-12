@@ -15,12 +15,18 @@
 
 [AI NATIVE APPLICATION ARCHITECTURE WHITE PAPER 2025](https://developer.aliyun.com/ebook/8479)
 
+> 值得肯定的是内容很全面、很清晰，是一篇合格的技术文档
+>
 > p114 RAG 的介绍，仅罗列了技术，缺少真实案例，如真实项目中，不同 RAG 实现技术，实现效果如何
 > 缺少 RAG 评估
 >
 > p103,"AI上下文工程" 写的过于简略，读后还是不知道如何实现记忆系统和上下文工程
 >
-> 自家产品带入过多，广告嫌疑，缺少与其他家产品对比，比如 AWS, Google Cloud 等 
+> 自家产品带入过多，广告嫌疑，缺少与其他家产品对比，比如 AWS, Google Cloud 等
+>
+> 第 六 章，AI 网关，重点介绍了阿里自家产品 Higress AI 网关，自己实现的，很清楚细节，这一章写的深入浅出, 但该项目要实现的目标太多，希望不要烂尾
+>
+> 第 七 章，作者应该是接触过实际案例，这部分写的比较接地气
 
 ### AI Agent Handbook
 
@@ -54,4 +60,13 @@
 [Building Generative AI Services with FastAPI](https://www.amazon.com/Building-Generative-Services-FastAPI-Context-Rich/dp/1098160304/ref=sr_1_1?crid=CC6ZTNQ27XK7&dib=eyJ2IjoiMSJ9.z7jEIzRqGfRulooL8pt2yhpc4KkL79szgK_Pw-RpddUHxa4emEOyj_rn1EXMDoJii0ST1A--Yr7v28Qwm2ICCscwTm049_aT9TqisYSioDOK2AqVTUMHGrWqJt-7Oy_Q-p03rl_69cHjiGezZuXOvKH5bzHf3TRxMe0sHb7gPPjXPz8prOHsDQqex_p0Xogcv6HP7tehSvp-HhDngYG3ICQ90848HmbUvLwDaF1ngrs.jqzDW7wLiGzutZqbzAOZVY_M7Eyz0dYayQVAo63glIg&dib_tag=se&keywords=Building+Generative+AI+Services+with+FastAPI&qid=1797081341&sprefix=building+generative+ai+services+with+fastapi%2Caps%2C345&sr=8-1)
 
 > 不是非常喜欢，内容缺乏聚焦，在 LLM provider 与 私有化部署 LLM 间摇摆
-> 但是，里面大量的工程思维，比如单元测试，python 类型化等等还是很有用的
+>
+> 里面大量的工程思维，比如单元测试，python 类型化等内容，对提升工程师素养，还是很有用的
+
+## Coding Agent Paper
+
+### A Source-Code Taxonomy of Coding Agent Architectures
+
+
+### Harness Engineering: Anatomy, Architecture, and Evolution of Coding
+
