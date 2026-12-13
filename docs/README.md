@@ -32,17 +32,26 @@
 
 [ai-agent-handbook](https://github.com/aliyun/ai-agent-handbook)
 
-> 目前读到 04 章，读的有点晕，大部分内容写的很大而空，很抽象，缺少工程映射
+> 实践篇很好，搜集了大量实际案例，对 Agent 如何在企业落地，有很好的启发
+
+
+### OpenAI A practical guide to building agents
+
+> 中规中矩，没有太多亮点
+>
+> 示例使用自家 sdk
 
 ### AI Agent Book
 
 [ai-agent-book](https://github.com/bojieli/ai-agent-book)
 
-> 示例工程 README 过长，让人读的烦躁，抓不住重点
+> 示例工程 README 很长很长，让人读的烦躁，感觉抓不住重点
 
 ### AI Infra Book
 
 [ai-infra-book](https://github.com/bojieli/ai-infra-book)
+
+> 内容应该是借助大模型生成的，读了一部分，感觉很跳跃，作者还需要仔细组织材料，形成由浅入深的逻辑，才更容易理解
 
 ### AI Agents in Action, 2025
 
